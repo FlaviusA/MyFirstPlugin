@@ -1,3 +1,3 @@
 This is a minecraft plugin on PaperMC API
-###Functionality
+### Functionality
 1. Yet to be updated
