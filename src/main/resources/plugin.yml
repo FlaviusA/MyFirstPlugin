@@ -1,0 +1,4 @@
+name: MyFirstPluginBiatch
+version: '1.0-SNAPSHOT'
+main: com.KingsOfEarthSMP.myFirstPluginBiatch.MyFirstPluginBiatch
+api-version: '1.21'
